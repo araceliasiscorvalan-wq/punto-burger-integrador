@@ -34,7 +34,7 @@ Revisión realizada el 01/12/2026 contra las cinco páginas de la consigna origi
 
 ## Entrega
 
-- [ ] Enlace al repositorio GitHub con acceso para la tutora si fuera privado.
+- [x] Enlace al repositorio GitHub público: https://github.com/araceliasiscorvalan-wq/punto-burger-integrador
 - [ ] Enlace al frontend desplegado y URL pública de la API.
 - [ ] Captura del tablero de Trello.
 - [ ] Captura de `npm test` en verde del backend.

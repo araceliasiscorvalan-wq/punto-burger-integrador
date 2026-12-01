@@ -4,7 +4,7 @@ Trabajo integrador, opción C: gestión de pedidos de un food truck con stack ME
 
 La aplicación permitirá crear pedidos, consultar los pendientes del más antiguo al más nuevo, ver el listado general del más reciente al más antiguo y avanzar cada pedido por `recibido`, `en preparación`, `listo` y `entregado`. El total siempre se calcula en el backend.
 
-> Estado actual: aplicación full-stack implementada y revisada localmente. El backend tiene 40 pruebas aprobadas y el frontend integrado, responsive y accesible tiene 15. Faltan las capturas finales, el repositorio remoto y el deploy con MongoDB Atlas.
+> Estado actual: aplicación full-stack implementada, revisada localmente y publicada en GitHub. El backend tiene 40 pruebas aprobadas y el frontend integrado, responsive y accesible tiene 15. Faltan las capturas finales y el deploy con MongoDB Atlas.
 
 ## Requisitos
 
@@ -67,6 +67,6 @@ En desarrollo, Vite reenvía las solicitudes `/api` a `http://127.0.0.1:4000`. E
 ## Enlaces
 
 - Trello: https://trello.com/b/piAAlwq7/food-truck-proyecto-integrador
-- Repositorio: pendiente.
+- Repositorio: https://github.com/araceliasiscorvalan-wq/punto-burger-integrador
 - Frontend publicado: pendiente.
 - API publicada: pendiente.
