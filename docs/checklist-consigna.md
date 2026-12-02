@@ -1,6 +1,6 @@
 # Checklist de cumplimiento de la consigna
 
-Revisión realizada el 01/12/2026 contra las cinco páginas de la consigna original.
+Revisión actualizada el 02/12/2026 contra las cinco páginas de la consigna original.
 
 ## Aplicación y requisitos técnicos
 
@@ -26,6 +26,7 @@ Revisión realizada el 01/12/2026 contra las cinco páginas de la consigna origi
 - [x] Trello enlazado en README; se registraron seis historias con criterios.
 - [x] `CLAUDE.md` en la raíz con stack, estructura y reglas obligatorias.
 - [x] `docs/prompts.md` ordenado y con el prompt de cinco partes.
+- [x] Evolución visual registrada con las correcciones elegidas por la autora y las dos versiones de la scooter conservadas.
 - [x] Plan revisado antes de implementar y ajustes documentados.
 - [x] Correcciones reales documentadas: estados, concurrencia, compatibilidad de tests y error HTML/JSON.
 - [x] Reflexión de 20 líneas que responde las cuatro preguntas.

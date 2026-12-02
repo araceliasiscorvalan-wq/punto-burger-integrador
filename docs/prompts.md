@@ -229,3 +229,43 @@ Finalmente actualicé el README, redacté la reflexión con 20 líneas basadas e
 **Resultado:** transformé el texto suelto en una lista ordenada y accesible con cuatro círculos numerados, unidos por una ruta curva punteada. Corregí la disposición responsive para que el camino se lea siempre de izquierda a derecha como 1, 2, 3 y 4. El cambio fue únicamente visual; el avance real continúa realizándose desde cada tarjeta de pedidos pendientes.
 
 Después de estos ajustes se volvieron a ejecutar las pruebas: **15 tests del frontend aprobados** y build de producción correcto.
+
+## 24. Primera propuesta de vehículo delivery - 02/12/2026
+
+**Mi pedido inicial:**
+
+> Me gustaría agregar una moto con una caja de delivery, pero quiero que realmente parezca una scooter y no un símbolo genérico. Tiene que combinar con Punto Burger y verse bien en el encabezado.
+
+**Mi revisión:** la primera ilustración dibujada directamente en SVG no parecía una moto clara. No la aprobé y pedí específicamente una scooter de perfil, con conductor y caja trasera de reparto. A partir de esa corrección se generó una ilustración original roja y se guardó como `frontend/src/assets/delivery-scooter.png`. Conservo esta imagen como evidencia de la primera propuesta visual.
+
+## 25. Cambio de contraste y versión final de la scooter - 02/12/2026
+
+**Mi prompt de corrección:**
+
+> Quiero volver al rojo total en el encabezado y que los colores de la moto y del chico sean otros para que se noten. Conservá la forma de scooter, el conductor y la caja de delivery.
+
+**Resultado:** cambié la carrocería a verde, la caja y la ropa a crema y el casco a oscuro. La forma, la pose y la composición se mantuvieron. La versión final quedó guardada como `frontend/src/assets/delivery-scooter-green.png`. Decidí conservar también la versión roja porque muestra la comparación y las modificaciones que pedí hasta llegar al resultado actual.
+
+## 26. Tamaño y ubicación de la ilustración - 02/12/2026
+
+**Mis pedidos de ajuste:**
+
+> Quiero que la moto esté arriba de “Así avanza cada pedido”, que sea un poco más chica y que se ajuste bien para mostrar una app bonita.
+
+Después de verla integrada consideré que había quedado demasiado pequeña y pedí aumentarla aproximadamente un 18 %. La versión actual está centrada sobre el recorrido, permite distinguir la scooter y la caja y no tapa los estados. Cada ajuste se comprobó en la aplicación real y se volvieron a ejecutar los 15 tests del frontend.
+
+## 27. Hamburguesa integrada a la identidad - 02/12/2026
+
+**Mi propuesta:**
+
+> Me gustaría que la “o” de Punto Burger fuera una hamburguesa. También quiero usar esa misma hamburguesa en el logo para que no haya dos símbolos diferentes.
+
+**Resultado:** reemplacé visualmente la `o` por una hamburguesa SVG, manteniendo `Punto Burger` como nombre accesible. Después bajé el ícono para alinearlo con el renglón de las letras. Reutilicé exactamente el mismo dibujo dentro del logo circular de la cabecera para formar una identidad coherente.
+
+## 28. Eslogan final - 02/12/2026
+
+Antes de cambiar el texto pedí evaluar distintas alternativas. Descarté “Sabor bien argentino, pedidos al toque y entregas sin vueltas” porque no representaba el tono que buscaba. Después elegí expresamente:
+
+> Hechas al momento, disfrutadas a lo grande.
+
+**Resultado:** se reemplazó solamente el eslogan, sin modificar ninguna función. La suite del frontend continuó con **15 tests aprobados**.
