@@ -30,16 +30,17 @@ Revisión actualizada el 02/12/2026 contra las cinco páginas de la consigna ori
 - [x] Plan revisado antes de implementar y ajustes documentados.
 - [x] Correcciones reales documentadas: estados, concurrencia, compatibilidad de tests y error HTML/JSON.
 - [x] Reflexión de 20 líneas que responde las cuatro preguntas.
-- [ ] Guardar captura del plan antes de la aprobación en `docs/evidencias/`.
-- [ ] Guardar captura o enlace visible del tablero de Trello.
+- [x] Guardar capturas del plan revisado antes de implementar (`docs/evidencias/01-plan-claude-revisado-parte-1.png` y `01-plan-claude-revisado-parte-2.png`).
+- [x] Guardar captura de los ajustes indicados antes de aprobar (`docs/evidencias/02-ajustes-del-plan.png`).
+- [x] Captura y enlace visible del tablero de Trello (`docs/evidencias/03-trello-historias.png`).
 
 ## Entrega
 
 - [x] Enlace al repositorio GitHub público: https://github.com/araceliasiscorvalan-wq/punto-burger-integrador
 - [ ] Enlace al frontend desplegado y URL pública de la API.
-- [ ] Captura del tablero de Trello.
-- [ ] Captura de `npm test` en verde del backend.
-- [ ] Captura de `npm test` en verde del frontend.
+- [x] Captura del tablero de Trello (`docs/evidencias/03-trello-historias.png`).
+- [x] Captura de `npm test` en verde del backend (`docs/evidencias/04-tests-backend.png`).
+- [x] Captura de `npm test` en verde del frontend (`docs/evidencias/05-tests-frontend.png`).
 - [x] `docs/prompts.md` y `docs/reflexion.md` incluidos.
 - [x] README con opción, ejecución local y variables necesarias sin valores reales.
 
