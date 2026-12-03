@@ -6,6 +6,15 @@ La aplicación permitirá crear pedidos, consultar los pendientes del más antig
 
 > Estado actual: aplicación full-stack implementada, revisada localmente y desplegada en Render con MongoDB Atlas. El backend tiene 40 pruebas aprobadas y el frontend integrado, responsive y accesible tiene 16. Solo faltan guardar las capturas finales del despliegue.
 
+## Funcionalidades principales
+
+- Crear pedidos manualmente o elegir hamburguesas desde una carta visual.
+- Recorrer un carrusel responsive con fotos originales, ingredientes y precios.
+- Sumar una opción al pedido y aumentar su cantidad al repetirla.
+- Consultar pedidos pendientes y avanzar sus estados en el orden permitido.
+- Consultar el historial general, con el total calculado únicamente en el backend.
+- Interfaz responsive con identidad propia, fondo de comidas y recursos guardados localmente.
+
 ## Requisitos
 
 - Node.js 22.12 o superior. Entorno verificado: v24.14.1.

@@ -1,5 +1,9 @@
 import { useState } from 'react';
 import { createOrder } from '../services/ordersApi';
+import baconBurger from '../assets/burger-bacon.png';
+import classicBurger from '../assets/burger-clasica.png';
+import doubleBurger from '../assets/burger-doble.png';
+import veggieBurger from '../assets/burger-veggie.png';
 
 const emptyItem = () => ({ name: '', quantity: 1, unitPrice: '' });
 
@@ -9,28 +13,28 @@ const burgerMenu = [
     description: 'Medallón, cheddar, lechuga, tomate y salsa de la casa.',
     price: 8500,
     badge: 'La de siempre',
-    icon: '🍔',
+    image: classicBurger,
   },
   {
     name: 'Doble Punto',
     description: 'Doble medallón, doble cheddar, cebolla y salsa especial.',
     price: 10500,
     badge: 'Más pedida',
-    icon: '🍔',
+    image: doubleBurger,
   },
   {
     name: 'Bacon BBQ',
     description: 'Medallón, cheddar, panceta crocante, cebolla y barbacoa.',
     price: 11500,
     badge: 'Bien potente',
-    icon: '🥓',
+    image: baconBurger,
   },
   {
     name: 'Veggie Punto',
     description: 'Medallón vegetal, queso, rúcula, tomate y alioli.',
     price: 9000,
     badge: 'Sin carne',
-    icon: '🌱',
+    image: veggieBurger,
   },
 ];
 
@@ -127,26 +131,28 @@ export default function OrderForm({ onCreated = () => {} }) {
 
         <fieldset className="menu-fieldset">
           <legend>Elegí del menú</legend>
-          <p className="menu-help">Podés sumar una opción o cargar un producto manualmente más abajo.</p>
-          <div className="burger-menu">
+          <p className="menu-help">Deslizá para ver todas las opciones y sumá la que quieras al pedido.</p>
+          <div className="burger-menu" aria-label="Carrusel de hamburguesas">
             {burgerMenu.map((burger) => (
               <article className="menu-card" key={burger.name}>
-                <div className="menu-card-top">
-                  <span className="menu-icon" aria-hidden="true">{burger.icon}</span>
-                  <span className="menu-badge">{burger.badge}</span>
-                </div>
-                <h3>{burger.name}</h3>
-                <p>{burger.description}</p>
-                <div className="menu-card-footer">
-                  <strong>{formatPrice(burger.price)}</strong>
-                  <button
-                    className="button menu-add-button"
-                    type="button"
-                    onClick={() => addMenuItem(burger)}
-                    aria-label={`Sumar ${burger.name} al pedido`}
-                  >
-                    + Sumar
-                  </button>
+                <img className="menu-photo" src={burger.image} alt="" aria-hidden="true" />
+                <div className="menu-card-body">
+                  <div className="menu-card-top">
+                    <span className="menu-badge">{burger.badge}</span>
+                  </div>
+                  <h3>{burger.name}</h3>
+                  <p>{burger.description}</p>
+                  <div className="menu-card-footer">
+                    <strong>{formatPrice(burger.price)}</strong>
+                    <button
+                      className="button menu-add-button"
+                      type="button"
+                      onClick={() => addMenuItem(burger)}
+                      aria-label={`Sumar ${burger.name} al pedido`}
+                    >
+                      + Sumar
+                    </button>
+                  </div>
                 </div>
               </article>
             ))}

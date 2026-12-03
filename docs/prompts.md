@@ -285,3 +285,27 @@ Antes de cambiar el texto pedí evaluar distintas alternativas. Descarté “Sab
 > Quiero que el fondo tenga un patrón parecido a la idea visual de los chats de WhatsApp, pero que sea propio de Punto Burger y no una copia. En vez de los íconos de chat, usá muchos emojis de comida como hamburguesas, papas, pizza, bebidas, tacos y panchos. Distribuilos de forma variada y repetida, con poca opacidad para que funcionen como textura y no dificulten la lectura. El patrón tiene que quedar detrás de todas las secciones, mantener la paleta rosa y roja y adaptarse también a pantallas chicas.
 
 **Resultado:** creé un patrón SVG original y repetible con catorce emojis de comida en distintas posiciones y rotaciones. Se aplicó como una capa fija de baja opacidad sobre el fondo general, detrás del contenido y sin capturar clics. En celulares el patrón reduce su escala y opacidad para conservar la legibilidad.
+
+## 31. Fotografías reales para la carta - 03/12/2026
+
+**Mi prompt visual:**
+
+> Quiero reemplazar los emojis de cada opción del menú por fotos realistas de las hamburguesas. Generá una imagen diferente para Clásica Punto, Doble Punto, Bacon BBQ y Veggie Punto, respetando los ingredientes de cada descripción. Necesito que parezcan parte de la misma sesión de producto: fondo crema cálido, luz suave, encuadre cercano, sin personas, logos, marcas de agua ni texto. Integralas arriba de cada tarjeta con el mismo recorte para que la carta siga ordenada y responsive. Conservá los emojis del patrón general del fondo porque ese diseño sí me gustó.
+
+**Resultado:** generé cuatro fotografías originales y las guardé como recursos locales del frontend. Cada tarjeta usa su imagen correspondiente con proporción uniforme y `object-fit: cover`; los nombres, ingredientes, precios y botones permanecen accesibles y el fondo de emojis no se modificó.
+
+## 32. Carta en formato carrusel - 03/12/2026
+
+**Mi pedido de ajuste:**
+
+> En vez de mostrar las hamburguesas como una cuadrícula, quiero que estén todas a lo largo en un carrusel horizontal para escoger. Así se recorre la carta hacia el costado y abajo queda más limpio y se puede visualizar mejor el detalle de lo que voy pidiendo. Mantené las fotos reales, los ingredientes, precios y botones. Hacé visible que se puede deslizar, usá scroll suave con ajuste por tarjeta y adaptalo a celular sin cambiar la lógica.
+
+**Resultado:** la carta pasó a una única fila horizontal con desplazamiento, barra personalizada y `scroll-snap` para que cada hamburguesa se alinee al recorrerla. Las tarjetas muestran parte de la opción siguiente como indicación visual y en celular ocupan el 86 % del ancho, dejando el detalle del pedido claramente debajo.
+
+## 33. Nuevo pedido a todo el ancho - 03/12/2026
+
+**Mi corrección de distribución:**
+
+> No quiero que la tarjeta de “Pedidos pendientes” quede al lado de “Nuevo pedido”. Bajala debajo y dejá al comienzo solamente “Nuevo pedido” ocupando todo el ancho. Aprovechá ese espacio para que el carrusel muestre varias hamburguesas a lo largo en escritorio, pero mantené el desplazamiento horizontal y la adaptación a celular.
+
+**Resultado:** la grilla principal pasó a una sola columna: primero aparece “Nuevo pedido”, debajo “Pedidos pendientes” y al final el historial. Con el nuevo ancho, el carrusel muestra aproximadamente tres tarjetas en escritorio, dos en tablet y una con parte de la siguiente en celular.
