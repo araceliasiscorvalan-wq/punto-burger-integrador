@@ -10,12 +10,14 @@ Esta carpeta reúne las capturas que solicita la consigna. Las imágenes deben m
 - [x] `03-trello-historias.png`: tablero con seis historias organizadas según su estado real; cinco terminadas y la interfaz en revisión final.
 - [x] `04-tests-backend.png`: terminal con las 6 suites y los 40 tests aprobados.
 - [x] `05-tests-frontend.png`: terminal con los 4 archivos y los 15 tests aprobados.
+- [x] `06-app-desplegada-encabezado.png`: URL pública, identidad de Punto Burger, recorrido de estados y comienzo de Nuevo pedido.
+- [x] `06-app-desplegada-menu-total.png`: carta con las cuatro fotografías, detalle del pedido y resumen del total estimado.
+- [x] `06-app-desplegada-pedidos.png`: pedido real con varios productos, total calculado, estado, pendientes e historial.
 
 ## Evidencia complementaria recomendada
 
-- [ ] `06-app-desplegada.png`: frontend funcionando desde https://punto-burger-8adp.onrender.com
-- [ ] `07-api-publica.png`: respuesta JSON correcta desde https://punto-burger-api.onrender.com/api/orders
-- [ ] `08-mongodb-atlas.png`: cluster activo y base utilizada, sin mostrar credenciales.
+- [x] `07-api-publica.png`: respuesta JSON correcta con `success: true`, varios productos, totales y estados desde la API publicada.
+- [x] `08-mongodb-atlas.png`: `Cluster0` activo y base `punto_burger` visible, sin mostrar credenciales.
 
 ## Decisiones visuales documentadas
 
