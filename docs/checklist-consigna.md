@@ -42,6 +42,9 @@ Revisión actualizada el 03/12/2026 contra las cinco páginas de la consigna ori
 - [x] Captura del tablero de Trello (`docs/evidencias/03-trello-historias.png`).
 - [x] Captura de `npm test` en verde del backend (`docs/evidencias/04-tests-backend.png`).
 - [x] Captura de `npm test` en verde del frontend (`docs/evidencias/05-tests-frontend.png`).
+- [x] Capturas recortadas de la aplicación desplegada: encabezado, carta/resumen y pedidos reales (`docs/evidencias/06-*.png`).
+- [x] Captura recortada de la API pública con respuesta JSON (`docs/evidencias/07-api-publica.png`).
+- [x] Captura recortada de MongoDB Atlas con `Cluster0` y la base `punto_burger` (`docs/evidencias/08-mongodb-atlas.png`).
 - [x] `docs/prompts.md` y `docs/reflexion.md` incluidos.
 - [x] README con opción, ejecución local y variables necesarias sin valores reales.
 
