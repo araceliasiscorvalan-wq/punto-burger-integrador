@@ -309,3 +309,11 @@ Antes de cambiar el texto pedí evaluar distintas alternativas. Descarté “Sab
 > No quiero que la tarjeta de “Pedidos pendientes” quede al lado de “Nuevo pedido”. Bajala debajo y dejá al comienzo solamente “Nuevo pedido” ocupando todo el ancho. Aprovechá ese espacio para que el carrusel muestre varias hamburguesas a lo largo en escritorio, pero mantené el desplazamiento horizontal y la adaptación a celular.
 
 **Resultado:** la grilla principal pasó a una sola columna: primero aparece “Nuevo pedido”, debajo “Pedidos pendientes” y al final el historial. Con el nuevo ancho, el carrusel muestra aproximadamente tres tarjetas en escritorio, dos en tablet y una con parte de la siguiente en celular.
+
+## 34. Total visible al seleccionar varios productos - 03/12/2026
+
+**Mi detección y pedido de corrección:**
+
+> Detecté que cuando pongo más de un producto parece que no los suma. Revisá primero si la cantidad y los distintos productos realmente se agregan. Si el problema es que no se muestra el resultado, agregá debajo del detalle un resumen que indique cuántas unidades seleccioné y el total estimado en pesos. Tiene que actualizarse al sumar, repetir, editar o quitar productos. Aclaralo como estimado porque, para respetar la consigna, el total definitivo debe seguir calculándose y validándose en el backend. Agregá una prueba con productos repetidos y diferentes.
+
+**Resultado:** la lógica ya acumulaba correctamente dos unidades de la misma hamburguesa y varios productos diferentes, pero no existía una devolución visual del importe. Se agregó un resumen reactivo con unidades seleccionadas y total estimado, una aclaración sobre el cálculo definitivo del servidor y una prueba con dos Clásicas más una Doble. La suite del frontend quedó en **17 tests aprobados**.

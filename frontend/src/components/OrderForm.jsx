@@ -49,6 +49,17 @@ export default function OrderForm({ onCreated = () => {} }) {
   const [items, setItems] = useState([emptyItem()]);
   const [status, setStatus] = useState('idle');
   const [message, setMessage] = useState('');
+  const estimatedTotal = items.reduce((total, item) => {
+    const quantity = Number(item.quantity);
+    const unitPrice = Number(item.unitPrice);
+    return total + (Number.isFinite(quantity) && Number.isFinite(unitPrice)
+      ? quantity * unitPrice
+      : 0);
+  }, 0);
+  const totalUnits = items.reduce((total, item) => {
+    const quantity = Number(item.quantity);
+    return total + (Number.isFinite(quantity) && quantity > 0 ? quantity : 0);
+  }, 0);
 
   function updateItem(index, field, value) {
     setItems((currentItems) =>
@@ -205,6 +216,18 @@ export default function OrderForm({ onCreated = () => {} }) {
             );
           })}</div>
         </fieldset>
+
+        <aside className="order-summary" aria-live="polite" aria-label="Resumen del pedido">
+          <div>
+            <span>Productos seleccionados</span>
+            <strong>{totalUnits}</strong>
+          </div>
+          <div className="order-total">
+            <span>Total estimado</span>
+            <strong>{formatPrice(estimatedTotal)}</strong>
+          </div>
+          <p>El total definitivo se valida y calcula en el servidor.</p>
+        </aside>
 
         <div className="form-actions">
           <button className="button button-secondary" type="button" onClick={() => setItems((current) => [...current, emptyItem()])}>

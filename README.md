@@ -4,13 +4,14 @@ Trabajo integrador, opción C: gestión de pedidos de un food truck con stack ME
 
 La aplicación permitirá crear pedidos, consultar los pendientes del más antiguo al más nuevo, ver el listado general del más reciente al más antiguo y avanzar cada pedido por `recibido`, `en preparación`, `listo` y `entregado`. El total siempre se calcula en el backend.
 
-> Estado actual: aplicación full-stack implementada, revisada localmente y desplegada en Render con MongoDB Atlas. El backend tiene 40 pruebas aprobadas y el frontend integrado, responsive y accesible tiene 16. Solo faltan guardar las capturas finales del despliegue.
+> Estado actual: aplicación full-stack implementada, revisada localmente y desplegada en Render con MongoDB Atlas. El backend tiene 40 pruebas aprobadas y el frontend integrado, responsive y accesible tiene 17. Solo faltan guardar las capturas finales del despliegue.
 
 ## Funcionalidades principales
 
 - Crear pedidos manualmente o elegir hamburguesas desde una carta visual.
 - Recorrer un carrusel responsive con fotos originales, ingredientes y precios.
 - Sumar una opción al pedido y aumentar su cantidad al repetirla.
+- Ver en tiempo real la cantidad seleccionada y un total estimado antes de crear el pedido.
 - Consultar pedidos pendientes y avanzar sus estados en el orden permitido.
 - Consultar el historial general, con el total calculado únicamente en el backend.
 - Interfaz responsive con identidad propia, fondo de comidas y recursos guardados localmente.

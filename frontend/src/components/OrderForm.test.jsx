@@ -45,6 +45,19 @@ describe('OrderForm', () => {
     expect(screen.getByLabelText(/cantidad 1/i)).toHaveValue(2);
   });
 
+  test('muestra la suma estimada de cantidades y precios seleccionados', async () => {
+    const user = userEvent.setup();
+    render(<OrderForm />);
+
+    await user.click(screen.getByRole('button', { name: /sumar clásica punto al pedido/i }));
+    await user.click(screen.getByRole('button', { name: /sumar clásica punto al pedido/i }));
+    await user.click(screen.getByRole('button', { name: /sumar doble punto al pedido/i }));
+
+    const summary = screen.getByLabelText(/resumen del pedido/i);
+    expect(summary).toHaveTextContent(/productos seleccionados\s*3/i);
+    expect(summary).toHaveTextContent(/total estimado\s*\$\s*27\.500/i);
+  });
+
   test('envía solamente los datos del pedido y muestra confirmación', async () => {
     const user = userEvent.setup();
     fetch.mockResolvedValue({
