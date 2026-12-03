@@ -28,6 +28,23 @@ describe('OrderForm', () => {
     expect(screen.getByRole('button', { name: /quitar producto 2/i })).toBeInTheDocument();
   });
 
+  test('permite elegir hamburguesas del menú y repetir una opción', async () => {
+    const user = userEvent.setup();
+    render(<OrderForm />);
+
+    expect(screen.getByRole('heading', { name: /doble punto/i })).toBeInTheDocument();
+    expect(screen.getByText('$ 10.500')).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: /sumar doble punto al pedido/i }));
+
+    expect(screen.getByLabelText(/producto 1/i)).toHaveValue('Doble Punto');
+    expect(screen.getByLabelText(/precio unitario 1/i)).toHaveValue(10500);
+
+    await user.click(screen.getByRole('button', { name: /sumar doble punto al pedido/i }));
+
+    expect(screen.getByLabelText(/cantidad 1/i)).toHaveValue(2);
+  });
+
   test('envía solamente los datos del pedido y muestra confirmación', async () => {
     const user = userEvent.setup();
     fetch.mockResolvedValue({

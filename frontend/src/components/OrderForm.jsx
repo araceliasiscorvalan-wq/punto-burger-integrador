@@ -3,6 +3,43 @@ import { createOrder } from '../services/ordersApi';
 
 const emptyItem = () => ({ name: '', quantity: 1, unitPrice: '' });
 
+const burgerMenu = [
+  {
+    name: 'Clásica Punto',
+    description: 'Medallón, cheddar, lechuga, tomate y salsa de la casa.',
+    price: 8500,
+    badge: 'La de siempre',
+    icon: '🍔',
+  },
+  {
+    name: 'Doble Punto',
+    description: 'Doble medallón, doble cheddar, cebolla y salsa especial.',
+    price: 10500,
+    badge: 'Más pedida',
+    icon: '🍔',
+  },
+  {
+    name: 'Bacon BBQ',
+    description: 'Medallón, cheddar, panceta crocante, cebolla y barbacoa.',
+    price: 11500,
+    badge: 'Bien potente',
+    icon: '🥓',
+  },
+  {
+    name: 'Veggie Punto',
+    description: 'Medallón vegetal, queso, rúcula, tomate y alioli.',
+    price: 9000,
+    badge: 'Sin carne',
+    icon: '🌱',
+  },
+];
+
+const formatPrice = (price) => new Intl.NumberFormat('es-AR', {
+  style: 'currency',
+  currency: 'ARS',
+  maximumFractionDigits: 0,
+}).format(price);
+
 export default function OrderForm({ onCreated = () => {} }) {
   const [customerName, setCustomerName] = useState('');
   const [items, setItems] = useState([emptyItem()]);
@@ -19,6 +56,33 @@ export default function OrderForm({ onCreated = () => {} }) {
 
   function removeItem(index) {
     setItems((currentItems) => currentItems.filter((_, itemIndex) => itemIndex !== index));
+  }
+
+  function addMenuItem(menuItem) {
+    setItems((currentItems) => {
+      const existingIndex = currentItems.findIndex((item) => item.name === menuItem.name);
+
+      if (existingIndex >= 0) {
+        return currentItems.map((item, index) =>
+          index === existingIndex
+            ? { ...item, quantity: Number(item.quantity) + 1 }
+            : item
+        );
+      }
+
+      const firstEmptyIndex = currentItems.findIndex(
+        (item) => item.name === '' && item.unitPrice === ''
+      );
+      const selectedItem = { name: menuItem.name, quantity: 1, unitPrice: menuItem.price };
+
+      if (firstEmptyIndex >= 0) {
+        return currentItems.map((item, index) =>
+          index === firstEmptyIndex ? selectedItem : item
+        );
+      }
+
+      return [...currentItems, selectedItem];
+    });
   }
 
   async function handleSubmit(event) {
@@ -61,8 +125,36 @@ export default function OrderForm({ onCreated = () => {} }) {
           required
         />
 
+        <fieldset className="menu-fieldset">
+          <legend>Elegí del menú</legend>
+          <p className="menu-help">Podés sumar una opción o cargar un producto manualmente más abajo.</p>
+          <div className="burger-menu">
+            {burgerMenu.map((burger) => (
+              <article className="menu-card" key={burger.name}>
+                <div className="menu-card-top">
+                  <span className="menu-icon" aria-hidden="true">{burger.icon}</span>
+                  <span className="menu-badge">{burger.badge}</span>
+                </div>
+                <h3>{burger.name}</h3>
+                <p>{burger.description}</p>
+                <div className="menu-card-footer">
+                  <strong>{formatPrice(burger.price)}</strong>
+                  <button
+                    className="button menu-add-button"
+                    type="button"
+                    onClick={() => addMenuItem(burger)}
+                    aria-label={`Sumar ${burger.name} al pedido`}
+                  >
+                    + Sumar
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
+        </fieldset>
+
         <fieldset>
-          <legend>Productos</legend>
+          <legend>Detalle del pedido</legend>
           <div className="items-stack">{items.map((item, index) => {
             const number = index + 1;
             return (

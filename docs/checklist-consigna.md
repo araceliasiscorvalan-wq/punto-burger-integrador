@@ -48,6 +48,6 @@ Revisión actualizada el 03/12/2026 contra las cinco páginas de la consigna ori
 ## Verificación local actual
 
 - Backend: 6 suites y 40 tests aprobados.
-- Frontend: 4 archivos y 15 tests aprobados.
+- Frontend: 4 archivos y 16 tests aprobados.
 - Build de producción de Vite aprobado.
 - Diseño responsive comprobado a 390 px y 1280 px.

@@ -23,7 +23,9 @@ button, input { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; }
 
-.app-shell { min-height: 100vh; background: radial-gradient(circle at 92% 12%, rgb(233 52 42 / 18%) 0, transparent 22rem), linear-gradient(180deg, #f8e8e7 0%, var(--pink) 100%); }
+.app-shell { position: relative; min-height: 100vh; isolation: isolate; background: radial-gradient(circle at 92% 12%, rgb(233 52 42 / 18%) 0, transparent 22rem), linear-gradient(180deg, #f8e8e7 0%, var(--pink) 100%); }
+.app-shell::before { position: fixed; z-index: 0; inset: 0; background-image: url('./assets/food-pattern.svg'); background-position: 0 0; background-size: 300px 240px; content: ''; opacity: .11; pointer-events: none; }
+.app-shell > main, .app-shell > footer { position: relative; z-index: 1; }
 .site-header { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: 1rem max(1.25rem, calc((100vw - 1200px) / 2)); color: #ffffff; background: rgb(29 21 11 / 96%); border-bottom: 3px solid var(--orange); box-shadow: 0 .5rem 1.5rem rgb(29 21 11 / 18%); backdrop-filter: blur(16px); }
 .brand { display: inline-flex; align-items: center; gap: .75rem; font-weight: 800; text-decoration: none; letter-spacing: -.02em; }
 .brand-mark { display: grid; place-items: center; width: 2.7rem; height: 2.7rem; padding: .34rem; background: var(--orange); border-radius: 50%; box-shadow: 0 .45rem 1.4rem rgb(233 52 42 / 24%); }
@@ -68,6 +70,18 @@ input { width: 100%; min-height: 2.8rem; padding: .7rem .8rem; color: var(--ink)
 input:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgb(0 104 55 / 12%); }
 fieldset { min-width: 0; margin: .4rem 0 0; padding: 0; border: 0; }
 legend { margin-bottom: .75rem; }
+.menu-fieldset { margin-top: 1rem; }
+.menu-help { margin: -.35rem 0 .85rem; color: var(--muted); font-size: .82rem; line-height: 1.5; }
+.burger-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
+.menu-card { display: flex; min-width: 0; min-height: 12.5rem; flex-direction: column; padding: .9rem; background: #fffdf9; border: 1px solid var(--line); border-radius: .9rem; box-shadow: 0 .5rem 1.2rem rgb(67 32 19 / 7%); }
+.menu-card-top, .menu-card-footer { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+.menu-icon { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; background: var(--surface-strong); border-radius: 50%; font-size: 1.2rem; }
+.menu-badge { padding: .25rem .5rem; color: var(--red-orange); background: #fde8e5; border-radius: 999px; font-size: .68rem; font-weight: 900; text-transform: uppercase; }
+.menu-card h3 { margin-top: .75rem; }
+.menu-card > p { flex: 1; margin: .4rem 0 .8rem; color: var(--muted); font-size: .78rem; line-height: 1.45; }
+.menu-card-footer strong { color: var(--green); font-size: .95rem; }
+.menu-add-button { min-height: 2.2rem; padding: .45rem .65rem; color: #ffffff; background: var(--orange); border-color: #bd211a; font-size: .75rem; }
+.menu-add-button:hover { filter: brightness(1.06); transform: translateY(-1px); }
 .items-stack { display: grid; gap: .8rem; }
 .item-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(5.5rem, .5fr) minmax(7rem, .7fr); gap: .5rem .65rem; padding: 1rem; background: var(--surface-strong); border: 1px solid var(--line); border-radius: .8rem; }
 .item-row label:nth-of-type(1) { grid-column: 1; }
@@ -109,6 +123,7 @@ footer { padding: 2rem 1.25rem; color: var(--muted); text-align: center; border-
 }
 
 @media (max-width: 620px) {
+  .app-shell::before { background-size: 255px 204px; opacity: .09; }
   .site-header { align-items: flex-start; padding: .85rem 1rem; }
   .brand > span:last-child { display: none; }
   nav { gap: .7rem; overflow-x: auto; }
@@ -118,6 +133,8 @@ footer { padding: 2rem 1.25rem; color: var(--muted); text-align: center; border-
   .route-line strong { font-size: .68rem; }
   .route-path { inset-inline: 2%; width: 96%; }
   .delivery-scooter { width: 6.7rem; margin-bottom: .25rem; }
+  .burger-menu { grid-template-columns: 1fr; }
+  .menu-card { min-height: auto; }
   .item-row { grid-template-columns: 1fr 1fr; }
   .item-row label:nth-of-type(1), .item-row input:nth-of-type(1) { grid-column: 1 / -1; }
   .item-row label:nth-of-type(2) { grid-column: 1; grid-row: 3; }

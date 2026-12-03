@@ -269,3 +269,19 @@ Antes de cambiar el texto pedí evaluar distintas alternativas. Descarté “Sab
 > Hechas al momento, disfrutadas a lo grande.
 
 **Resultado:** se reemplazó solamente el eslogan, sin modificar ninguna función. La suite del frontend continuó con **15 tests aprobados**.
+
+## 29. Carta de hamburguesas - 03/12/2026
+
+**Mi prompt de mejora:**
+
+> La aplicación funciona, pero en “Nuevo pedido” no se ven las opciones de hamburguesas. Quiero agregar una carta corta y visual con el nombre, los ingredientes y el precio de cada una. Al tocar una opción tiene que cargarse automáticamente en el detalle del pedido y, si la vuelvo a elegir, aumentar la cantidad. Conservá también la carga manual para no limitar el sistema. No envíes datos visuales ni campos nuevos a la API: el backend debe seguir recibiendo solamente `customerName` e `items` y calculando el total. Mantené la paleta de Punto Burger, el diseño responsive, la accesibilidad de los botones y agregá una prueba de componente para esta interacción.
+
+**Resultado:** incorporé las opciones Clásica Punto, Doble Punto, Bacon BBQ y Veggie Punto con una descripción breve y precios en pesos argentinos. El botón “Sumar” completa el primer producto vacío, agrega uno nuevo cuando corresponde y aumenta la cantidad si se repite la misma hamburguesa. La carga manual sigue disponible y el contrato de la API no cambió. Se agregó una prueba específica y el resultado final quedó en **16 tests del frontend aprobados**, además del build de producción correcto.
+
+## 30. Fondo con patrón de comida - 03/12/2026
+
+**Mi prompt de diseño:**
+
+> Quiero que el fondo tenga un patrón parecido a la idea visual de los chats de WhatsApp, pero que sea propio de Punto Burger y no una copia. En vez de los íconos de chat, usá muchos emojis de comida como hamburguesas, papas, pizza, bebidas, tacos y panchos. Distribuilos de forma variada y repetida, con poca opacidad para que funcionen como textura y no dificulten la lectura. El patrón tiene que quedar detrás de todas las secciones, mantener la paleta rosa y roja y adaptarse también a pantallas chicas.
+
+**Resultado:** creé un patrón SVG original y repetible con catorce emojis de comida en distintas posiciones y rotaciones. Se aplicó como una capa fija de baja opacidad sobre el fondo general, detrás del contenido y sin capturar clics. En celulares el patrón reduce su escala y opacidad para conservar la legibilidad.
