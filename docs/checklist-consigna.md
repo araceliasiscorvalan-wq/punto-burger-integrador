@@ -1,6 +1,6 @@
 # Checklist de cumplimiento de la consigna
 
-Revisión actualizada el 02/12/2026 contra las cinco páginas de la consigna original.
+Revisión actualizada el 03/12/2026 contra las cinco páginas de la consigna original.
 
 ## Aplicación y requisitos técnicos
 
@@ -19,7 +19,7 @@ Revisión actualizada el 02/12/2026 contra las cinco páginas de la consigna ori
 - [x] Tests de integración para los tres endpoints y casos borde.
 - [x] Tests de componentes del frontend.
 - [x] `.env.example`, `.env` ignorado y búsqueda de secretos sin coincidencias.
-- [ ] Frontend y backend publicados con base MongoDB Atlas.
+- [x] Frontend y backend publicados en Render con base MongoDB Atlas.
 
 ## Proceso con IA
 
@@ -37,7 +37,8 @@ Revisión actualizada el 02/12/2026 contra las cinco páginas de la consigna ori
 ## Entrega
 
 - [x] Enlace al repositorio GitHub público: https://github.com/araceliasiscorvalan-wq/punto-burger-integrador
-- [ ] Enlace al frontend desplegado y URL pública de la API.
+- [x] Frontend desplegado: https://punto-burger-8adp.onrender.com
+- [x] API pública: https://punto-burger-api.onrender.com/api/orders
 - [x] Captura del tablero de Trello (`docs/evidencias/03-trello-historias.png`).
 - [x] Captura de `npm test` en verde del backend (`docs/evidencias/04-tests-backend.png`).
 - [x] Captura de `npm test` en verde del frontend (`docs/evidencias/05-tests-frontend.png`).

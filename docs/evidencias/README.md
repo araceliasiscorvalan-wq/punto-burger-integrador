@@ -13,9 +13,9 @@ Esta carpeta reúne las capturas que solicita la consigna. Las imágenes deben m
 
 ## Evidencia complementaria recomendada
 
-- `06-app-desplegada.png`: frontend funcionando desde su URL pública.
-- `07-api-publica.png`: respuesta JSON correcta de un endpoint publicado.
-- `08-mongodb-atlas.png`: cluster activo y base utilizada, sin mostrar credenciales.
+- [ ] `06-app-desplegada.png`: frontend funcionando desde https://punto-burger-8adp.onrender.com
+- [ ] `07-api-publica.png`: respuesta JSON correcta desde https://punto-burger-api.onrender.com/api/orders
+- [ ] `08-mongodb-atlas.png`: cluster activo y base utilizada, sin mostrar credenciales.
 
 ## Decisiones visuales documentadas
 
